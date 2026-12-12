@@ -1,0 +1,52 @@
+{
+  "manifest_version": 3,
+  "name": "FillUp – Encrypted Autofill & Passwords",
+  "short_name": "FillUp",
+  "version": "1.0.0",
+  "description": "Autofill your personal details and logins on any website. Everything is encrypted with your master password.",
+  "minimum_chrome_version": "116",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "FillUp",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": ["storage", "scripting", "alarms", "idle", "favicon"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "all_frames": true,
+      "run_at": "document_start"
+    }
+  ],
+  "commands": {
+    "fill-login": {
+      "suggested_key": { "default": "Alt+Shift+L" },
+      "description": "Autofill the most recently used login for this site"
+    },
+    "fill-identity": {
+      "suggested_key": { "default": "Alt+Shift+I" },
+      "description": "Autofill your default identity (name, address, phone…)"
+    }
+  },
+  "externally_connectable": {
+    "ids": []
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+  }
+}

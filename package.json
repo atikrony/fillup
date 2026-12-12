@@ -1,0 +1,20 @@
+{
+  "name": "fillup",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "FillUp – encrypted autofill and password manager browser extension",
+  "scripts": {
+    "test": "node tests/unit.mjs && node tests/e2e.mjs",
+    "test:unit": "node tests/unit.mjs",
+    "test:e2e": "node tests/e2e.mjs",
+    "package": "python scripts/package.py",
+    "test:package": "python scripts/package.py && node tests/e2e.mjs --packaged",
+    "test:mutants": "node tests/mutants.mjs",
+    "crx": "python scripts/package.py && python scripts/pack-crx.py",
+    "update-psl": "node scripts/build-psl.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.2"
+  }
+}

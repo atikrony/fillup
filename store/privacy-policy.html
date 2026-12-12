@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FillUp Privacy Policy</title>
+<style>
+  body { margin: 0; background: #f8fafc; color: #1f2937; font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+  h1 { font-size: 30px; margin: 0 0 6px; }
+  h2 { font-size: 19px; margin: 32px 0 8px; }
+  .meta { color: #64748b; margin: 0 0 28px; }
+  .summary { background: #eef2ff; border: 1px solid #c7d2fe; border-radius: 12px; padding: 16px 20px; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  .fill { background: #fef3c7; padding: 0 4px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>FillUp Privacy Policy</h1>
+  <p class="meta">Effective date: 4 December 2026 · Developer: <span class="fill">[your name or company]</span> · Contact: <span class="fill">[your support email]</span></p>
+
+  <p class="summary"><strong>In short:</strong> FillUp keeps your data on your device, encrypted with your master password. We, the developer, never receive it. FillUp has no servers, no accounts, no analytics and no advertising, and it makes no network requests.</p>
+
+  <h2>What FillUp stores</h2>
+  <p>Only what you choose to save:</p>
+  <ul>
+    <li><strong>Identities:</strong> name, title, email address, phone number, company, postal address and birthday.</li>
+    <li><strong>Logins:</strong> website address, username, password, notes, and up to five previous passwords for each login.</li>
+    <li><strong>Settings:</strong> auto-lock time and similar preferences.</li>
+    <li><strong>Sites where you chose “Never”</strong> for saving logins.</li>
+  </ul>
+
+  <h2>Where it is stored and how it is protected</h2>
+  <ul>
+    <li>Identities, logins and the “Never” list are stored in your browser’s extension storage on your device, encrypted with AES-256-GCM. The encryption key is derived from your master password using PBKDF2-SHA256 with 600,000 iterations.</li>
+    <li>Your master password is never stored or sent anywhere.</li>
+    <li>While FillUp is unlocked, the key is kept in memory only. It is cleared when FillUp locks (after the inactivity period you set, when your computer locks, or when you lock it yourself) and when the browser closes.</li>
+    <li>Settings are not secret and are stored unencrypted.</li>
+    <li>When you sign in on a website, FillUp keeps the login you typed in memory for up to two minutes, so it can ask whether you want to save it. It is deleted if you don’t answer.</li>
+  </ul>
+
+  <h2>How FillUp uses web pages</h2>
+  <p>FillUp’s content script runs on the websites you visit so it can recognise form fields and offer to save logins you type. It reads form fields only on your own device. It fills data only when you ask (by clicking Fill or pressing a FillUp shortcut), and only into parts of the page that belong to that website. FillUp does not record your browsing history and does not read page content beyond form fields.</p>
+
+  <h2>What FillUp does not do</h2>
+  <ul>
+    <li>It does not send your data to the developer or to any third party.</li>
+    <li>It does not sell, share or rent data.</li>
+    <li>It does not use your data for advertising, analytics, profiling or creditworthiness.</li>
+    <li>It does not sync between devices. Backups are files you export yourself, and they stay encrypted.</li>
+  </ul>
+
+  <h2>Your control over your data</h2>
+  <ul>
+    <li>View, edit and delete any item at any time in FillUp.</li>
+    <li>Export an encrypted backup from Settings → Backup.</li>
+    <li>Erase everything from Settings → Danger zone → Erase vault.</li>
+    <li>Uninstalling FillUp removes all of its stored data from your browser.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>FillUp is not directed at children and does not knowingly collect data from anyone.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, we will update the effective date above and publish the new version at the same address. A change that would send data off your device would require your explicit consent first.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <span class="fill">[your support email]</span>.</p>
+</main>
+</body>
+</html>
